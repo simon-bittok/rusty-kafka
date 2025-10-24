@@ -1,0 +1,16 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n    INSERT INTO messages (\n        id,\n        name,\n        message\n    ) VALUES ( $1, $2, $3 )\n    ON CONFLICT (id) DO NOTHING\n    ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Int4",
+        "Varchar",
+        "Varchar"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "697688fbb8d81d819ff2d9e434087a0ec965e6f18d78f4437b0b2ad8e2812bf3"
+}

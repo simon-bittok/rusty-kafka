@@ -1,0 +1,16 @@
+{
+  "db_name": "PostgreSQL",
+  "query": "\n        UPDATE messages\n        SET\n            name = $1,\n            message = $2\n        WHERE\n            id = $3\n        ",
+  "describe": {
+    "columns": [],
+    "parameters": {
+      "Left": [
+        "Varchar",
+        "Varchar",
+        "Int4"
+      ]
+    },
+    "nullable": []
+  },
+  "hash": "3d052dc7b7b544e6b221f9d9336ac82e599d1ae5e39fa0683b794db5fc9b819d"
+}
